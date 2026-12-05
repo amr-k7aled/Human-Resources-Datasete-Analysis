@@ -1,8 +1,51 @@
-Project Description
-Developed an end-to-end HR Analytics Project to transform raw human resources data into actionable insights and support data-driven decision-making. The project covered data cleaning and preprocessing, Exploratory Data Analysis (EDA), identifying key factors influencing employee satisfaction and attrition, applying Machine Learning techniques to forecast workforce trends, and developing an interactive Tableau dashboard to visualize key performance indicators (KPIs) and present actionable insights.
+## **Project Description**
 
-Team Members:
+**1. Project Name:**\
+HR Analytics – Employee Attrition Analysis
+
+**2. Project Idea:**\
+Analyze employee data to understand why employees leave their jobs, identify important factors affecting attrition, and use Machine Learning to predict employee behavior.
+
+**3. Team Members:**
+
 - Amr Khaled Saad
 - Bishoy George Karam
 - Anas Ibrahim Abd Elfattah
 - Ahmad Ibrahim Ahmad
+
+**4. Work Plan:**
+
+- Week 1: Data Cleaning using SQL and Python.
+- Week 2: Data Analysis and Visualization.
+- Week 3: Machine Learning and Model Evaluation.
+- Week 4: Tableau Dashboard and Final Presentation.
+
+**5. Roles & Responsibilities:**
+
+- Data Collection and Cleaning.
+- Data Analysis.
+- Machine Learning.
+- Data Visualization.
+- Documentation and Presentation.
+
+**6. KPIs:**
+
+- Employee Attrition Rate.
+- Employee Retention Rate.
+- Average Monthly Income.
+- Job Satisfaction.
+- Employee Promotion Rate.
+- Model Accuracy, Recall, Precision, and ROC-AUC.
+
+**7. Instructor:**\
+[ESlam]
+
+**8. Project Files:**
+
+- Dataset.
+- Python Notebooks.
+- SQL Queries.
+- Data Visualizations.
+- Machine Learning Models.
+- Tableau Dashboard.
+- Final Presentation.
