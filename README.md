@@ -49,3 +49,6 @@ Analyze employee data to understand why employees leave their jobs, identify imp
 - Machine Learning Models.
 - Tableau Dashboard.
 - Final Presentation.
+
+link
+https://drive.google.com/file/d/1uXjVkxghJB25cKcocefduoHxpHlw6jzk/view?usp=sharing
